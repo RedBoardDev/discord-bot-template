@@ -1,5 +1,10 @@
 {
   "extends": "@discord-bot/typescript-config/tsconfig.library.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "types": []
+  },
   "include": ["src/**/*"],
   "exclude": [
     "node_modules",
