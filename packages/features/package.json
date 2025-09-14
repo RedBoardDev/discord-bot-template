@@ -8,10 +8,14 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "typecheck": "tsc --noEmit",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "lint": "biome lint .",
+    "format": "biome format --write ."
   },
-  "dependencies": {},
-  "devDependencies": {
+  "dependencies": {
+    "@discord-bot/features-sdk": "*",
+    "@discord-bot/logger": "*",
     "@discord-bot/typescript-config": "*"
-  }
+  },
+  "devDependencies": {}
 }

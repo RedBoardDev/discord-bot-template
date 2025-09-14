@@ -6,6 +6,14 @@
   "files": [
     "*.json"
   ],
+  "scripts": {
+    "build": "echo 'No build needed for config package'",
+    "dev": "echo 'No dev needed for config package'",
+    "typecheck": "echo 'No typecheck needed for config package'",
+    "clean": "echo 'No clean needed for config package'",
+    "lint": "echo 'No lint needed for config package'",
+    "format": "echo 'No format needed for config package'"
+  },
   "devDependencies": {
     "typescript": "^5.9.2"
   }

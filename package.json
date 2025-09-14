@@ -15,7 +15,7 @@
     "lint": "turbo run lint",
     "clean": "turbo run clean",
     "typecheck": "turbo run typecheck",
-    "format": "biome format --write .",
+    "format": "turbo run format",
     "format:check": "biome format .",
     "lint:biome": "biome lint --write .",
     "lint:biome:check": "biome lint .",
@@ -32,7 +32,6 @@
   "dependencies": {
     "@discord-bot/typescript-config": "*",
     "discord.js": "^14.16.3",
-    "dotenv": "^16.4.7",
     "zod": "^4.1.8"
   }
 }

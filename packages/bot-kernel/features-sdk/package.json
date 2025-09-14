@@ -7,7 +7,10 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
     "clean": "rm -rf dist",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
     "prepublishOnly": "npm run clean && npm run build"
   },
   "exports": {
@@ -18,7 +21,6 @@
     }
   },
   "dependencies": {
-    "discord.js": "^14.14.1",
     "node-cron": "^3.0.3",
     "reflect-metadata": "^0.2.1"
   },
