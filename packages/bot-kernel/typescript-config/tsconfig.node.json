@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    // Node.js specific
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    // Node environment
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types"],
+
+    // Output
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": ".",
+
+    // Path mapping for internal imports
+    "paths": {
+      "@/*": ["./src/*"],
+      "@discord-bot/features": ["../packages/features/src"],
+      "@discord-bot/features-sdk": ["../packages/bot-kernel/features-sdk/src"],
+      "@discord-bot/logger": ["../packages/bot-kernel/logger/src"],
+      "@discord-bot/discord": ["../packages/bot-kernel/discord/src"]
+    },
+
+    // Node specific emit
+    "noEmit": false,
+    "emitDeclarationOnly": false,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Runtime
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*", "src/**/*.json"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*.test.ts",
+    "**/*.spec.ts",
+    "coverage",
+    ".turbo"
+  ]
+}

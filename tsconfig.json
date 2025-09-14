@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "@discord-bot/typescript-config/tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@discord-bot/bot": ["./bot/src"],
+      "@discord-bot/features": ["./packages/features/src"],
+      "@discord-bot/features-sdk": ["./packages/bot-kernel/features-sdk/src"],
+      "@discord-bot/logger": ["./packages/bot-kernel/logger/src"],
+      "@discord-bot/discord": ["./packages/bot-kernel/discord/src"],
+      "@discord-bot/typescript-config": ["./packages/bot-kernel/typescript-config"]
+    },
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "incremental": true,
+    "tsBuildInfoFile": ".tsbuildinfo"
+  },
+  "references": [
+    { "path": "./bot" },
+    { "path": "./packages/features" },
+    { "path": "./packages/bot-kernel/features-sdk" },
+    { "path": "./packages/bot-kernel/logger" },
+    { "path": "./packages/bot-kernel/discord" },
+    { "path": "./packages/bot-kernel/typescript-config" }
+  ],
+  "include": [],
+  "exclude": [
+    "node_modules",
+    "**/dist",
+    "**/coverage",
+    "**/.turbo",
+    "**/**.test.ts",
+    "**/**.spec.ts"
+  ]
+}

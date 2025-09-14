@@ -1,0 +1,36 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.2.2/schema.json",
+  "root": false,
+  "extends": "//",
+  "overrides": [
+    {
+      "include": ["src/commands/**/*.ts", "src/events/**/*.ts"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noExplicitAny": "error",
+            "noConsoleLog": "warn"
+          },
+          "style": {
+            "noNonNullAssertion": "off",
+            "noParameterAssign": "warn"
+          },
+          "complexity": {
+            "noForEach": "warn",
+            "useArrowFunction": "error"
+          }
+        }
+      }
+    },
+    {
+      "include": ["src/index.ts", "src/bot.ts"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noConsoleLog": "warn"
+          }
+        }
+      }
+    }
+  ]
+}

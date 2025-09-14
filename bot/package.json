@@ -1,0 +1,22 @@
+{
+  "name": "@discord-bot/bot",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false --require tsconfig-paths/register src/index.ts",
+    "start": "tsx --require tsconfig-paths/register src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@discord-bot/typescript-config": "*",
+    "@discord-bot/logger": "*",
+    "@discord-bot/features-sdk": "*",
+    "@discord-bot/features": "*",
+    "reflect-metadata": "^0.2.2",
+    "discord.js": "^14.14.1"
+  },
+  "devDependencies": {}
+}

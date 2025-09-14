@@ -1,0 +1,12 @@
+{
+  "name": "@discord-bot/typescript-config",
+  "version": "1.0.0",
+  "description": "Shared Typescript configuration",
+  "main": "index.js",
+  "files": [
+    "*.json"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
